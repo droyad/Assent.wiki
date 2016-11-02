@@ -19,8 +19,6 @@ this.Assent("String To Assert")
 To customise the behaviour:
 
 ```
-this.Assent("String To Assert")
-```
 var configuration = new Configuration()
 	.UsingExtension(".json")
 
