@@ -4,11 +4,11 @@ uses common diff tools to report on and resolve test failures.
 It is test framework agnostic and works with `.NET Framework 4.5`, 
 `NET Standard 1.3` and `.NET Core 1.0`.
 
-# Installation
+## Installation
 Install the package from nuget by adding `Assent` to your `project.json` dependencies
 or running `install-package Assent` from the NuGet tool window.
 
-# Getting Started
+## Getting Started
 In your test, do your usual setup and execution, but replace your assert
 line with:
 

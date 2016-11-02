@@ -1,0 +1,6 @@
+* [Home](Home)
+* [How It Works](How-It-Works)
+* [Configuration](Configuration)
+    * [Comparison](Comparison)
+    * [Naming](Naming)
+    * [Reporting](Reporting)
