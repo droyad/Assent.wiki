@@ -12,18 +12,18 @@ return a new mutated instance of `Configuration`, similar to LINQ methods.
 For example:
 
 ```
-Configuration commongConfiguration = new Configuration()
+Configuration commonConfiguration = new Configuration()
 	.UsingComparer(new CustomComparer());
 
 public void Test1()
 {
-    var testConfiguration = commongConfiguration.UsingExtension("json");
+    var testConfiguration = commonConfiguration.UsingExtension("json");
     this.Assent("String To Assert", testConfiguration);
 }
 
 public void Test2()
 {
-    var testConfiguration = commongConfiguration;
-    this.Assent("String To Assert", testConfiguration); // Will use the default extension, not `json`
+    // Will use the default extension (`txt`), not `json`
+    this.Assent("String To Assert", commonConfiguration ); 
 }
 ```
