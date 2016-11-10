@@ -21,7 +21,8 @@ Instead of implementing `IReporter`, simple reporters can be specified using a d
 
 ```
 configuration.UsingReporter(
-    (recieved, approved) => Log.Warning("Expected {recieved}, Got {approved}", recieved, approved)
+    (recieved, approved) => 
+        Log.Warning("Expected {recieved}, Got {approved}", recieved, approved)
 );
 ```
 
