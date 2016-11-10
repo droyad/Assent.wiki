@@ -17,6 +17,15 @@ class LogReporter : IReporter
 configuration.UsingReporter(new LogReporter());
 ```
 
+Instead of implementing `IReporter`, simple reporters can be specified using a delegate. For example:
+
+```
+configuration.UsingReporter(
+    (recieved, approved) => Log.Warning("Expected {recieved}, Got {approved}", recieved, approved)
+);
+```
+
+
 ## Diff Report Customisation
 New diff programs can be added or the order thereof changed by
 passing a new instance of `DiffReporter`:
