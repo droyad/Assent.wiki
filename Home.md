@@ -29,3 +29,5 @@ You can use your favourite assertion library, see the [Comparer](#Comparer) page
 
 ## Automated Builds
 Having a diff tool pop up during an automated build is not ideal, so it can be disabled by setting the `AssentNonInteractive` environment variable to `true`.
+
+The `Engine.IsNonInteractive` static property can be used to see if this variable is set from within your tests or helpers.
