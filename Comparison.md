@@ -13,19 +13,21 @@ public class CustomComparer : IComparer<string>
     }
 }
 
-configuration.UsingComparer(new CustomComparer);
+configuration = configuration.UsingComparer(new CustomComparer());
 ```
 
 A delegate that throws an exception (example uses [FluentAssertions](http://www.fluentassertions.com/))
 ```
-configuration.UsingComparer((recieved, approved) => recieved.Should().Be(approved));
+configuration = 
+    configuration.UsingComparer((recieved, approved) => recieved.Should().Be(approved));
 ```
 
 A delegate that returns a `CompareResult`
 ```
-configuration.UsingComparer(
-    (recieved, approved) => received == approved 
-        ? CompareResult.Pass()
-        : CompareResult.Fail("Strings differ");
-);
+configuration = 
+    configuration.UsingComparer(
+        (recieved, approved) => received == approved 
+            ? CompareResult.Pass()
+            : CompareResult.Fail("Strings differ");
+    );
 ```
