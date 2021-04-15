@@ -1,7 +1,7 @@
 Assent compares the output of a test (the `received` value) with a previously approved value loaded from an `approved` file.
 
 When the test is run, it will look for an `approved` file in the same 
-directory as the code file. See the [Naming](#Naming) on how this is achieved
+directory as the code file. See the [Naming](Naming) on how this is achieved
 and how to customise this. On the first run, an empty `approved`file is created.
 
 If the received value does not match the value in
