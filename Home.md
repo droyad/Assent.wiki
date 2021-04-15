@@ -25,7 +25,7 @@ var configuration = new Configuration()
 this.Assent("String To Assert", configuration)
 ```
 
-You can use your favourite assertion library, see the [Comparer](#Comparer) page for details.
+You can use your favourite assertion library, see the [Comparer](Comparer) page for details.
 
 ## Automated Builds
 Having a diff tool pop up during an automated build is not ideal, so it can be disabled by setting the `AssentNonInteractive` environment variable to `true`.
