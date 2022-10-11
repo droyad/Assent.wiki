@@ -1,29 +1,3 @@
-## Changing The Reporter
-The reporter behaviour can also be modified to use something other than 
-a diff tool (for example a logger) by implementing `IReporter`:
-
-```
-class LogReporter : IReporter
-{
-	public void Report(string recieved, string approved)
-	{
-		Log.Warning("Expected {recieved}, Got {approved}", recieved, approved);
-	}
-}
-
-configuration.UsingReporter(new LogReporter());
-```
-
-Instead of implementing `IReporter`, simple reporters can be specified using a delegate. For example:
-
-```
-configuration.UsingReporter(
-    (recieved, approved) => 
-        Log.Warning("Expected {recieved}, Got {approved}", recieved, approved)
-);
-```
-
-
 ## Diff Report Customisation
 The Beyond Compare, VsCode, KDiff and several other diff tools are supported out of the box. If the defaults don't work for you, you have two options:
 1.
@@ -53,3 +27,28 @@ configuration.UsingReporter(reporter);
 ```
 
 If you have time, please submit a PR with your new reporter.
+
+## Changing The Reporter
+The reporter behaviour can also be modified to use something other than 
+a diff tool (for example a logger) by implementing `IReporter`:
+
+```
+class LogReporter : IReporter
+{
+	public void Report(string recieved, string approved)
+	{
+		Log.Warning("Expected {recieved}, Got {approved}", recieved, approved);
+	}
+}
+
+configuration.UsingReporter(new LogReporter());
+```
+
+Instead of implementing `IReporter`, simple reporters can be specified using a delegate. For example:
+
+```
+configuration.UsingReporter(
+    (recieved, approved) => 
+        Log.Warning("Expected {recieved}, Got {approved}", recieved, approved)
+);
+```
